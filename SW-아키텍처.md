@@ -1,6 +1,6 @@
 <html>
 <body>
-<h2>레이어드 아키텍처 구조 그림</h2>
+<h2>레이어드 아키텍처 구성도</h2>
 
 ![레이어드](https://github.com/user-attachments/assets/a5eea390-fbbb-43b6-9157-8e12ad241d78)
 <br>
