@@ -43,11 +43,11 @@ Model | 데이터 구조 | 엔티티 및 DTO를 정의
 <p>이러한 계층 분리를 통해 각 계층이 독립적으로 테스트 가능하며, 하나의 계층에서 변경이 일어나더라도 다른 계층에 미치는 영향을 최소화할 수 있음.</p>
 <hr>
 <h2><strong>4. 글로벌 설정과 공통 모듈을 분리하여 재사용성 극대화</strong></h2>
-<p><code>global</code> 패키지는 공통적인 기능(예: 예외 처리, 공통 응답, 필터 등)을 관리하는 역할을 합니다.</p>
+<p>global패키지는 공통적인 기능(예: 예외 처리, 공통 응답, 필터 등)을 관리하는 역할을 합니다.</p>
 <ul>
-<li ><code>global/response</code>: 모든 API 응답을 <code>BaseResponse</code> 형태로 일관되게 유지.</li>
-<li> <code>global/handler</code>: 예외 처리를 일관성 있게 적용하여 유지보수성 향상.</li>
-<li> <code>global/config</code>: 프로젝트 전반의 설정을 중앙에서 관리.</li></ul>
+<li>global/response: 모든 API 응답을 BaseResponse> 형태로 일관되게 유지.</li>
+<li>global/handler: 예외 처리를 일관성 있게 적용하여 유지보수성 향상.</li>
+<li>global/config: 프로젝트 전반의 설정을 중앙에서 관리.</li></ul>
 <blockquote>
 <p>📌 <strong>이렇게 공통 기능을 전역(global) 패키지로 분리함으로써, 각 도메인은 비즈니스 로직에만 집중할 수 있도록 설계되었습니다.</p>
 </blockquote>
