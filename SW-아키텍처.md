@@ -1,5 +1,9 @@
 <html>
 <body>
+<h2>레이어드 아키텍처 구조 그림</h2>
+
+![레이어드](https://github.com/user-attachments/assets/a5eea390-fbbb-43b6-9157-8e12ad241d78)
+<br>
 <h3>
 <strong>레이어드 아키텍처를 적용한 이유</strong>
 </h3>
