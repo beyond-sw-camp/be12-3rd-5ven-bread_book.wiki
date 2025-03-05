@@ -7,7 +7,7 @@
 <hr>
 <h2><strong>1. 유지보수성과 확장성을 고려한 설계</strong></h2>
 <p>레이어드 아키텍처는 기능별로 역할을 분리하여 코드가 체계적으로 정리되도록 도와줍니다.
-<br>저희 프로젝트에서는 <code>controller</code>, <code>service</code>, <code data-start="298" data-end="310">repository</code>, <code>model</code>을 각 도메인별(<code >member</code>, <code>product</code>, <code>order</code> 등)로 분리하여 구성하였습니다.
+<br><code>controller</code>, <code>service</code>, <code data-start="298" data-end="310">repository</code>, <code>model</code>을 각 도메인별(<code >member</code>, <code>product</code>, <code>order</code> 등)로 분리하여 구성하였습니다.
 </p>
 
 <p>이러한 구조를 선택한 이유는:</p>
